@@ -10,5 +10,13 @@ The repository includes a dummy excel file to serve as input layout model. That 
 
 1. Column S should be filled for every valid line on the .xlsx file. The code will stop reading the spreadsheet when that column is empty.
 
-2. There should be a "Subtype" header somewhere on the first line, as this column will define the data labels on the scatter plot.
+2. There should be a "Subtype" header somewhere on the first line, as that column will define the data labels on the scatter plot.
 ___
+
+**Used Libraries**
+
+C3
+
+Simple Slider
+
+Excel Reader
