@@ -2,7 +2,7 @@
 
 **Presentation**
 
-This tool consists in a scatter plot generated from the input inside an Excel spreadsheet, with sliders to hide/show the x-y axes' ranges and a regression line to fit the data.
+This tool consists in a scatter plot generated from the input inside an Excel spreadsheet with OSV data. It includes sliders to hide/show the x-y axes' ranges and a regression line to fit the data.
 ___
 
 **Excel Input (.xlsx file)**
