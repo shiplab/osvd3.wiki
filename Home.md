@@ -15,8 +15,8 @@ ___
 
 **Used Libraries**
 
-C3
+C3.js: http://c3js.org/.
 
-Simple Slider
+jQuery Simple Slider: http://loopj.com/jquery-simple-slider/.
 
-Excel Reader
+Excel Reader: ?.
