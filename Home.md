@@ -2,7 +2,7 @@
 
 **Presentation**
 
-This tool consists in a scatter plot generated from the input inside an Excel spreadsheet, with sliders to filter the x-y axes' ranges and a regression line to fit the data.
+This tool consists in a scatter plot generated from the input inside an Excel spreadsheet, with sliders to hide/show the x-y axes' ranges and a regression line to fit the data.
 ___
 
 **Excel Input (.xlsx file)**
@@ -20,4 +20,4 @@ C3.js: http://c3js.org/.
 
 jQuery Simple Slider: http://loopj.com/jquery-simple-slider/.
 
-?Excel Reader?: ?.
+Sheet JS: http://sheetjs.com/.
