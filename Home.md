@@ -13,7 +13,7 @@ The repository includes a dummy excel file to serve as input layout model. That 
 2. There should be a "Subtype" header somewhere on the first line, as that column will define the data labels on the scatter plot.
 ___
 
-**Used Libraries**
+**Credited Libraries**
 
 C3.js: http://c3js.org/.
 
