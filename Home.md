@@ -24,7 +24,7 @@ blablabla
 ___
 ### Regression Line
 
-A simple linear regression is plotted to fit the numerical data. The line is updated when the data is filtered to a certain range with the sliders, but it is still not being properly updated when a certain OSV subtype is hidden or shown.
+A simple linear regression is plotted to fit the numerical data. The line is updated when the data is filtered to a certain range with the sliders, but it is still not being properly updated when a certain OSV subtype is hidden or shown (as described [here](https://github.com/icarofonseca/ShipLab/issues/1)).
 ___
 ### Credited Libraries
 
