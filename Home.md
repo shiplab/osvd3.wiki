@@ -20,11 +20,11 @@ The code uses different object structures to handle the OSV data for different p
 
 The objects `plotcordx` and `plotcordy` are filled only with the point coordinates on the current scatter plot. They are written with some pre-processing to avoid including ships which do not contain the necessary data and to match the plot coordinates to the standard C3 template, including separate them per `Subtype`.
 
-Finally, `position` stores a mapping between the order of the plot coordinates and their associated data inside `allShips` (and therefore inside the spreadsheet). It is used to fetch the data list related to a given point when the user clicks on it.
+Finally, `position_plot` stores a mapping between the order of the plot coordinates and their associated data inside `allShips` (and therefore inside the spreadsheet). It is used to fetch the data list related to a given point when the user clicks on it.
 ___
 ### Filter Sliders
 
-blablabla
+Two sliders are configured as filters for the plotted x and y axes' ranges. This filtering requires a new pre-processing to remove subtypes and coordinates which have been hidden due to the new plot range and therefore to update the mapping in `position_plot`.
 ___
 ### Regression Line
 
