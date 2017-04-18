@@ -34,6 +34,6 @@ ___
 
 C3.js: http://c3js.org/.
 
-jQuery Simple Slider: http://loopj.com/jquery-simple-slider/.
+jQuery: https://jquery.com/.
 
 Sheet JS: http://sheetjs.com/.
