@@ -6,13 +6,17 @@ This is a scatter plot automatically generated from the input inside an Excel sp
 ___
 ### Excel Input
 
-The repository includes a dummy excel file (USC.xlsx) to serve as input layout model. The first line is a header with the data labels. The code will read the following lines, each of them corresponding to a ship, and store the data in an object (`allShips`). Data labels associated with columns which contain numerical values can be shown on the scatter plot, either on the vertical or horizontal axis.
+The repository includes a dummy excel file (USC.xlsx) to serve as input layout model. The first line is a header with the data labels. The code will read the following lines, each of them corresponding to a ship, and store the data inside the `allShips` object. Data labels associated with columns which contain numerical values can be shown on the scatter plot, either on the vertical or horizontal axis.
 
 The provided layout is highly customizable, however some details should be paid attention to:
 
-1. Column S (`IMO_No`) should be filled for every valid line on the .xlsx file. The code will stop reading the spreadsheet when that column is empty.
+1. OSV data is stored on the `OSV_Register` sheet.
 
-2. There should be a `Subtype` header somewhere on the first line, as that column will define the data labels on the scatter plot.
+2. Column S (`IMO_No`) should be filled for every valid line on the .xlsx file. The code will stop reading the spreadsheet when that column is empty.
+
+3. There should be a `Subtype` header somewhere on the first line, as that column will define the data labels on the scatter plot.
+
+Note: if you updated the spreadsheet and want to refresh the scatter plot accordingly, give a hard refresh on your browser tab to reload it with empty cache.
 ___
 ### Object Structure
 
