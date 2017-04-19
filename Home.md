@@ -18,7 +18,7 @@ The provided layout is highly customizable, however some details should be paid 
 
 Note: if you updated the spreadsheet and want to refresh the scatter plot accordingly, give a hard refresh on your browser tab to reload it with empty cache.
 ___
-### Object Structure
+### Object Structures
 
 The code uses different object structures to handle the OSV data for different purposes. The object `allShips` stores all the data parsed from the Excel spreadsheet. It is the spreadsheet's mirror inside the code and the ships inside it follow the same order as the spreadsheet's lines.
 
