@@ -2,7 +2,7 @@
 
 ### Presentation
 
-This is a scatter plot automatically generated from the input inside an Excel spreadsheet with OSV data. It allows dynamic selection of the plotted coordinates and includes sliders to hide/show the x-y axes' ranges and a regression line to fit the data. The user can also click on the data points to show a list with all the data associated with it inside the spreadsheet.
+This is a scatter plot automatically generated from the input inside an Excel spreadsheet with OSV data. It allows dynamic selection of the plotted coordinates and includes sliders to hide/show the x-y axes' ranges and a regression line to fit the data. The user can also click on any point to show a list with all the data associated to it inside the spreadsheet.
 ___
 ### Excel Input
 
@@ -28,7 +28,7 @@ Finally, `position_plot` stores a mapping between the order of the plot coordina
 ___
 ### Filter Sliders
 
-Two sliders are configured as filters for the plotted x and y axes' ranges. This filtering requires a new pre-processing to remove subtypes and coordinates which have been hidden due to the new plot range and therefore to update the mapping in `position_plot`.
+Two sliders are configured as filters for the plotted x and y axes' ranges. This filtering requires a new data pre-processing to remove subtypes and coordinates which have been hidden due to the new plot range, which in turn requires an update to the mapping stored in `position_plot`.
 ___
 ### Regression Line
 
