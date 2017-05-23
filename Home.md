@@ -14,7 +14,7 @@ The provided layout is highly customizable, however some details should be paid 
 
 2. Column S (`IMO_No`) should be filled for every valid line on the .xlsx file. The code will stop reading the spreadsheet when that column is empty.
 
-3. There should be a `Subtype` header somewhere on the first line, as that column will define the data labels on the scatter plot.
+3. There should be a `Subtype` header somewhere on the first line, as the entries on that column will define the data labels on the scatter plot.
 
 Note: if you updated the spreadsheet and want to refresh the scatter plot accordingly, give a hard refresh on your browser tab to reload it with empty cache.
 ___
