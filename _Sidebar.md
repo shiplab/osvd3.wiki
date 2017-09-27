@@ -1,6 +1,0 @@
--[Presentation](#OSV-Scatter-Plot)
--[Excel Input](#excel-input)
--[Object Structures](#excel-input)
--[Filter Sliders](#excel-input)
--[Regression Line](#excel-input)
--[Credited Libraries](#excel-input)
