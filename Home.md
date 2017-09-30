@@ -1,6 +1,6 @@
 # OSV Scatter Plot
 
-This is a scatter plot automatically generated from the input inside an Excel spreadsheet with OSV data. It allows dynamic selection of the plotted coordinates and includes sliders to hide/show the x-y axes' ranges and a regression line to fit the data. The user can also click on any point to show a list with all the data associated to it inside the spreadsheet.
+This is a scatter plot automatically generated from an Excel spreadsheet with OSV data. It allows dynamic selection of the plotted coordinates and includes sliders to hide/show the x-y axes' ranges and a regression line to fit the data. The user can also click on any point to show a list with all the data associated to it inside the spreadsheet.
 
 ## Excel Input
 
